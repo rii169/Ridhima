@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ridhima — Portfolio 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <nav class="top-nav">
+      <a href="#about">ABOUT ★</a><a href="#quests">MY WORK ★</a><a href="#contact">CONTACT ME ★</a>
+      <span class="nav-status">DINO LOADING LAB 🦕</span>
+    </nav>
+
+    <main>
+      <!-- PAGE 01 -->
+      <section class="screen landing" id="home">
+        <div class="landing-window glass">
+          <div class="portrait-frame">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <img src="assets/portrait.png" alt="Ridhima portrait" />
+          </div>
+          <div class="landing-copy">
+            <p class="year">2026</p>
+            <h1>PORTFOLIO</h1>
+            <button class="start-button" id="startButton">START <span>➜</span></button>
+            <p class="press-start">✦ PRESS START TO BEGIN ✦</p>
+          </div>
+          <div class="cursor-rail" aria-hidden="true"><span></span><b>➤</b></div>
+        </div>
+        <div class="tiny-star">★</div>
+      </section>
+
+      <!-- LOADING SCREEN -->
+      <section class="screen loading-screen" id="loading" aria-label="Loading portfolio">
+        <div class="loading-panel">
+          <div class="dino">🦕</div>
+          <p class="loading-title">LOADING PLAYER...</p>
+          <div class="loading-track"><div class="loading-fill"></div></div>
+          <p class="loading-percent"><span id="loadPercent">0</span>% COMPLETE</p>
+          <p class="loading-note">PLEASE WAIT, GOOD THINGS TAKE A LITTLE TIME ✦</p>
+        </div>
+      </section>
+
+      <!-- PAGE 02 -->
+      <section class="screen about-screen" id="about">
+        <div class="section-ribbon"><span>ABOUT ME ★ SKILLS ★</span></div>
+        <div class="level-pill"><small>LEVEL 01</small><strong>MEET THE PLAYER</strong></div>
+        <div class="about-heading">
+          <p>PLAYER 01:</p>
+          <h2>RIDHIMA</h2>
+        </div>
+        <div class="about-layout">
+          <article class="about-note">
+            <div class="pink-heading">✦ ABOUT ME ✦</div>
+            <p>HEY! I'M RIDHIMA, A SECOND-YEAR COMMUNICATION DESIGN STUDENT WHO LOVES EXPERIMENTING WITH VISUALS, TYPOGRAPHY AND CREATIVE STORYTELLING.</p>
+          </article>
+          <article class="id-card-wrap">
+            <div class="id-hook">♜<span>🧸</span></div>
+            <div class="id-card">
+              <img src="assets/avatar.png" alt="Pixel avatar illustration" />
+              <div class="id-details">
+                <p><b>Class:</b> Communication Design Student</p>
+                <p><b>Level:</b> Year 2</p>
+                <p><b>Location:</b> Mumbai, India</p>
+                <p><b>Current Status:</b> Learning, creating & experimenting</p>
+                <p><b>Main Quest:</b> Turning ideas into visual stories.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <a class="bottom-ribbon" href="#skills">MY QUESTS ★</a>
+      </section>
+
+      <!-- PAGE 03 -->
+      <section class="screen skills-screen" id="skills">
+        <div class="section-ribbon"><a href="#about">ABOUT ME ★</a><span>PLAYER'S SKILLS ★</span></div>
+        <div class="level-pill yellow"><small>LEVEL 02</small><strong>PLAYER'S SKILLS</strong></div>
+        <div class="skills-layout">
+          <div class="skill-card">
+            <p class="mini-label">MY CREATIVE TOOLKIT</p>
+            <h2>SKILL<br>UNLOCKED!</h2>
+            <div class="skill-tags"><span>GRAPHIC DESIGN</span><span>TYPOGRAPHY</span><span>VISUAL STORYTELLING</span><span>LAYOUT DESIGN</span><span>IDEATION</span></div>
+          </div>
+          <div class="software-card">
+            <h3>TOOLS I PLAY WITH</h3>
+            <div class="app-grid">
+              <div class="app-icon ai">Ai</div><div class="app-icon ps">Ps</div><div class="app-icon id">Id</div><div class="app-icon fig">F</div><div class="app-icon pr">Pr</div><div class="app-icon can">Canva</div>
+            </div>
+            <p>Always curious. Always learning.<br>New tools, new possibilities.</p>
+          </div>
+        </div>
+        <a class="bottom-ribbon" href="#quests">NEXT LEVEL ↓</a>
+      </section>
+
+      <!-- PAGE 04 -->
+      <section class="screen quests-screen" id="quests">
+        <div class="section-ribbon"><a href="#home">R I D H I M A ★</a><span>MY QUESTS ★</span></div>
+        <div class="level-pill"><small>LEVEL 03</small><strong>MY QUESTS</strong></div>
+        <h2 class="quest-title">SELECT A MISSION</h2>
+        <p class="quest-subtitle">A FEW THINGS I'VE BEEN MAKING LATELY...</p>
+        <div class="quest-grid">
+          <a class="quest-card quest-one" href="#cheese"><span class="quest-number">01</span><div class="quest-art">Aa</div><h3>THE CHEESE QUEST</h3><p>Typography · Letterforms · Exploration</p><span class="play-link">OPEN MISSION ↗</span></a>
+          <a class="quest-card quest-two" href="#flip"><span class="quest-number">02</span><div class="quest-art">✿</div><h3>VISUAL EXPERIMENTS</h3><p>Colour · Composition · Play</p><span class="play-link">OPEN MISSION ↗</span></a>
+          <a class="quest-card quest-three" href="#contact"><span class="quest-number">03</span><div class="quest-art">✎</div><h3>MORE TO COME</h3><p>Currently in progress...</p><span class="play-link">STAY TUNED ↗</span></a>
+        </div>
+        <a class="bottom-ribbon" href="#cheese">START A QUEST ★</a>
+      </section>
+
+      <!-- PAGE 05 -->
+      <section class="screen cheese-screen" id="cheese">
+        <div class="section-ribbon"><a href="#quests">MY QUESTS ★</a><span>MISSION 01: TYPOGRAPHY</span></div>
+        <div class="cheese-header"><p>THE CHEESE QUEST</p><h2>LET'S GET<br>EXPERIMENTAL!</h2><span>A LETTERFORM EXPLORATION</span></div>
+        <div class="cheese-content">
+          <div class="letter-board" aria-label="Decorative letterform board"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span></div>
+          <div class="cheese-description"><h3>MISSION BRIEF</h3><p>An exploration of typography through a playful cheese-inspired visual language. This project looks at how letterforms can change character through shape, texture, colour and composition.</p><h3>WHAT I EXPLORED</h3><p>Building a visual alphabet, testing forms and turning the process of learning typography into an interactive experience.</p><span class="stamp">EXPERIMENT<br>NO. 001</span></div>
+        </div>
+        <a class="bottom-ribbon" href="#flip">NEXT MISSION ↓</a>
+      </section>
+
+      <!-- PAGE 06 / SECOND LAST: FLIP CARD -->
+      <section class="screen flip-screen" id="flip">
+        <div class="section-ribbon"><a href="#cheese">PREVIOUS MISSION ★</a><span>FLIP THE CARD!</span></div>
+        <div class="flip-intro"><p>ONE LAST LITTLE SURPRISE</p><h2>FLIP THE CARD!</h2><span>CLICK THE CARD TO SEE THE OTHER SIDE ✦</span></div>
+        <button class="flip-card-button" id="flipCard" aria-label="Flip the portfolio card">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-front">
+              <span class="card-top">R / 2026</span><strong>R</strong><span class="card-bottom">A LITTLE BIT ABOUT MY WORK<br>✦ CLICK TO FLIP ✦</span>
+            </span>
+            <span class="flip-face flip-back">
+              <span class="card-top">THANKS FOR LOOKING!</span><strong>♡</strong><span class="card-bottom">MADE WITH CURIOSITY,<br>COFFEE & A LOT OF LOVE.</span>
+            </span>
+          </span>
+        </button>
+        <a class="bottom-ribbon" href="#contact">ONE MORE PAGE ↓</a>
+      </section>
+
+      <!-- PAGE 07 -->
+      <section class="screen contact-screen" id="contact">
+        <div class="section-ribbon"><a href="#home">BACK TO START ↑</a><span>GAME OVER ★</span></div>
+        <div class="thankyou-panel">
+          <p class="end-label">YOU'VE REACHED THE END!</p>
+          <h2>THANK YOU<br>FOR PLAYING!</h2>
+          <div class="end-star">✦ ★ ✦</div>
+          <p class="end-copy">THANKS FOR TAKING A LITTLE TOUR OF MY CREATIVE WORLD.</p>
+          <a class="contact-button" href="mailto:hello@example.com">LET'S CONNECT ↗</a>
+          <p class="tiny-footer">R I D H I M A · PORTFOLIO 2026</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
